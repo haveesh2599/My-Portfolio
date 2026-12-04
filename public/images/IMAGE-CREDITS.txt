@@ -1,0 +1,4 @@
+Portfolio portrait assets:
+- hero-portrait.png: transparent black-and-white portrait cutout supplied/generated for the portfolio.
+- about-portrait.png: professionally styled black-and-white About portrait generated from the supplied outdoor portrait.
+- ../favicon.png: approved yellow-and-black circular portrait.

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.firebase/
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+*.pem
